@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; max-width: 700px; margin: auto; text-align: center; }
+form { margin-bottom: 20px; }
+input { margin: 5px; padding: 5px; }
+table { width: 100%; border-collapse: collapse; }
+button { margin: 3px; cursor: pointer; }
